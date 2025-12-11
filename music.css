@@ -1,0 +1,576 @@
+body{
+	font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+h1, h2, h3{
+	font-family: "silkscreen", sans-serif;
+}
+
+body.interior #pie{
+	background: url("../images/fondo.png") repeat-x top center;
+	background-color: transparent;
+	position: fixed;
+	width: 100%;
+	bottom: 0;
+	padding: 152px 0 0 0;
+}
+
+body.interior #pie p.last{
+	background-color: #585eff;
+	display: block;
+	margin: 0;
+	padding: 0 0 10px 0;
+}
+
+body.interior #navegacion_secundaria{
+	background-color: #585eff;
+	padding: 20px 0 0 0;
+}
+
+
+
+#cabecera{
+	width: 100%;
+	height: 100px;
+	background: #585eff;
+	position: relative;
+}
+
+#logo{
+	width: 100px;
+    position: absolute;
+    left: 0px ;
+    top: 0px;
+}
+
+#nombre{
+	width: 500px;
+    position: absolute;
+    left: 110px ;
+    top: 0px;
+}
+
+#nombre h1{
+	margin: 10px;
+	padding: 0;
+	font-size: 36px;
+	color: #21ef80;
+}
+
+#nombre h2{
+	margin: 10px;
+	padding: 0;
+	font-size: 20px;
+}
+
+#logo img{
+	width: 100px;
+}
+
+#principal{
+	background: #000000 url("../images/fondonegro.png") no-repeat bottom center;
+	height: 800px;
+	color: #21ef80;
+	margin: 0;
+	padding: 10px 0 0 0;
+}
+
+.titulo{
+	width: 800px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+#navegacion_primaria{
+	width: 600px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+
+body.interior #navegacion_primaria{
+	width: 600px;
+	margin: 0 auto 100px;
+	text-align: center;
+}
+
+#navegacion_primaria ul{
+	list-style-type: none;
+	padding: 0;
+	margin: 50px 0 0 0;
+
+}
+
+#navegacion_primaria li{
+  margin: 5px 0;
+  background-color: #ff63d8;
+  border: 1px solid #cb34a5;
+}
+
+#navegacion_primaria li a{
+	display: block;
+	margin: 0;
+	padding: 10px;
+	font-family: "silkscreen", sans-serif;
+	color: #000000;
+}
+
+#listado, #contenido{
+	background: #00c49c url("../images/fondoverde.png") no-repeat bottom center;
+	padding: 20px 0 200px 0;
+	min-height: 600px;
+	display: block;
+	overflow: auto;
+}
+
+body.interior #listado, body.interior #contenido{
+	background: #f8ca57 url("../images/sunset.png") repeat-x; top center;
+	padding: 20px 0 350px 0;
+	min-height: 600px;
+	display: block;
+	overflow: auto;
+}
+
+body.interior #contenido{
+
+	padding: 0 100px 350px 100px;
+}
+
+body.interior #contenido img{
+
+	width: 500px;
+	background-color: white;
+	padding: 150px 20px 20px 20px;
+	border:1px solid gray;
+	float: right;
+	margin: 0 20px;
+}
+
+#discos ul{
+	display: block;
+	width: 800px;
+	height: 100px;
+	list-style-type: none;
+	padding: 0;
+	margin: 0 auto;
+
+}
+
+#discos li{
+	display: block;
+	width: 250px;
+	float: left;
+	margin: 5px	;
+	background-color: #f7f7f0;
+	border: 1px solid #21ef80;
+	text-align: center;
+	font-family: "silkscreen", sans-serif;
+}
+
+#discos li a{
+	display: block;
+	margin: 0;
+	padding: 10px;
+	color: #00c49c;
+}
+
+.discoTitulo{
+	font-size: 20px;
+	padding: 0 0 5px 0;
+}
+.discoAutor{
+	font-size: 15px;
+	padding: 0 0 5px 0;
+}
+
+
+#recomendados{
+	width: 800px;
+	margin: 0 auto;
+	height: 200px;
+	position: relative;
+}
+
+
+#vinilo1{
+    width: 140px; 
+    height: 140px;
+    position: absolute;
+    top:15px  ;
+    left: 175px;
+    z-index: 3;
+}
+
+#vinilo1 img, #vinilo4 img{
+    width: 140px; 
+    height: 140px;
+}
+
+
+#vinilo2{
+    width: 110px; 
+    height: 110px;
+    position: absolute;
+    top: 20px  ;
+    left: 75px;
+    z-index: 2;
+
+}
+
+#vinilo2 img, #vinilo5 img{
+    width: 110px; 
+    height: 110px;
+}
+
+#vinilo3{
+    width: 80px; 
+    height: 80px;
+    position: absolute;
+    top: 35px  ;
+    left: 0px;
+    z-index: 1;
+
+}
+
+#vinilo3 img, #vinilo6 img{
+   	width: 80px; 
+    height: 80px;
+}
+
+#vinilo4{
+    width: 140px; 
+    height: 140px;
+    position: absolute;
+    top: 15px  ;
+    right: 175px;
+    z-index: 3;
+
+}
+
+#vinilo5{
+    width: 110px; 
+    height: 110px;
+    position: absolute;
+    top: 20px  ;
+    right: 75px;
+    z-index: 2;
+
+}
+
+#vinilo6{
+    width: 80px; 
+    height: 80px;
+    position: absolute;
+    top: 35px  ;
+    right: 0px;
+    z-index: 1;
+
+}
+
+#pie{
+	padding: 20px 0;
+	font-size: 14px;
+	background-color: #8488f4;
+}
+
+#pie ul{
+	display: block;
+	width: 800px;
+	height: 100px;
+	list-style-type: none;
+	padding: 0;
+	margin: 0 auto;
+
+}
+
+#pie li{
+	display: block;
+	width: 250px;
+	float: left;
+	margin: 5px	;
+	background-color: #ff63d8;
+	border: 1px solid #cb34a5;
+	text-align: center;
+	font-family: "silkscreen", sans-serif;
+}
+
+#pie p{
+	margin: 5px 0;
+	text-align: center;
+	font-family: "silkscreen", sans-serif;
+}
+
+#pie li a{
+	display: block;
+	margin: 0;
+	padding: 10px;
+	color: #585eff;
+}
+
+.actual{
+	background-color: #9f8fff !important;
+}
+
+.container {
+	max-width:400px;
+	width:100%;
+	margin:0 auto;
+	position:relative;
+}
+
+#contact input[type="text"], #contact input[type="email"], #contact input[type="tel"], #contact input[type="url"], #contact textarea, #contact button[type="submit"] { font:400 12px/16px "Open Sans", Helvetica, Arial, sans-serif; }
+
+#contact {
+	padding:25px;
+	margin:50px 0;
+}
+
+#contact h3 {
+	color: #F96;
+	display: block;
+	font-size: 30px;
+	font-weight: 400;
+}
+
+#contact h4 {
+	margin:5px 0 15px;
+	display:block;
+	font-size:13px;
+}
+
+fieldset {
+	border: medium none !important;
+	margin: 0 0 10px;
+	min-width: 100%;
+	padding: 0;
+	width: 100%;
+}
+
+#contact input[type="text"], #contact input[type="email"], #contact input[type="tel"], #contact input[type="url"], #contact textarea {
+	width:100%;
+	border:1px solid #CCC;
+	background:#FFF;
+	margin:0 0 5px;
+	padding:10px;
+}
+
+#contact input[type="text"]:hover, #contact input[type="email"]:hover, #contact input[type="tel"]:hover, #contact input[type="url"]:hover, #contact textarea:hover {
+	-webkit-transition:border-color 0.3s ease-in-out;
+	-moz-transition:border-color 0.3s ease-in-out;
+	transition:border-color 0.3s ease-in-out;
+	border:1px solid #AAA;
+}
+
+#contact textarea {
+	height:100px;
+	max-width:100%;
+  resize:none;
+}
+
+#contact button[type="submit"] {
+	cursor:pointer;
+	width:100%;
+	border:none;
+	background:#585eff;
+	color:#FFF;
+	margin:0 0 5px;
+	padding:10px;
+	font-size:15px;
+}
+
+#contact button[type="submit"]:hover {
+	background:#09C;
+	-webkit-transition:background 0.3s ease-in-out;
+	-moz-transition:background 0.3s ease-in-out;
+	transition:background-color 0.3s ease-in-out;
+}
+
+#contact button[type="submit"]:active { box-shadow:inset 0 1px 3px #585eff; }
+
+#contact input:focus, #contact textarea:focus {
+	outline:0;
+	border:1px solid #999;
+}
+::-webkit-input-placeholder {
+ color:#888;
+}
+:-moz-placeholder {
+ color:#888;
+}
+::-moz-placeholder {
+ color:#888;
+}
+:-ms-input-placeholder {
+ color:#888;
+}
+
+
+/* Desktops */
+@media all and (min-width: 1024px) and (max-width: 1280px) { 
+
+}
+/* Tablets horizontal */
+@media all and (min-width: 650px) and (max-width: 1024px) { 
+	
+	#cabecera{
+		background-color: green !important;
+	}
+
+	.titulo{
+		width: 600px;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	#principal{
+		background: #000000 url("../images/fondonegro.png") no-repeat bottom left;
+		height: 500px;
+	}
+	#recomendados{
+		width: 640px;
+	}
+
+	#discos ul{
+		width: 650px;
+	}
+
+	#discos li{
+		width: 200px;
+	}
+
+	#discos img{
+		width: 180px;
+	}
+
+	#pie ul{
+		width: 640px;
+	}
+
+	#pie li{
+		width: 200px;
+	}
+
+	body.interior #contenido img{
+
+		width: 80%;
+		background-color: white;
+		padding: 10px;
+		border:1px solid gray;
+		margin:0 auto;
+		float: none;
+	}
+
+}
+
+/* Celus */
+@media all and (max-width: 650px) { 
+
+	#cabecera{
+		background-color: red !important;
+		height: 80px;
+	}
+
+	#logo{
+		width: 80px;
+	}
+
+	#nombre{
+	    left: 90px ;
+	    width: 300px;
+	    overflow: hidden;
+	    height: 80px;
+	}
+
+	#nombre h1{
+		font-size: 26px;
+		color: #21ef80;
+	}
+
+	#nombre h2{
+		font-size: 15px;
+	}
+
+	#logo img{
+		width: 80px;
+	}
+
+	#navegacion_primaria, body.interior #navegacion_primaria {
+		width: 80%;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	#principal{
+		background-size: 800px;
+		height: 500px;
+		color: #21ef80;
+		margin: 0;
+		padding: 10px 0 0 0;
+	}
+
+	.titulo{
+		width: 100%;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	.titulo h1{
+		font-size: 24px;
+	}
+
+	.titulo h2{
+		font-size: 18px;
+	}
+
+	#discos ul{
+		width: 530px;	
+	}
+
+	#pie ul{
+		width: 100%;
+		height: auto;
+	}
+
+	#pie li{
+		width: 80%;
+		margin: 10px auto;
+		float: none;
+	}
+
+	#recomendados{
+		display: none;
+	}
+
+	#discos ul{
+		width: 400px;
+	}
+
+	#discos li{
+		width: 180px;
+	}
+
+	#discos img{
+		width: 150px;
+	}
+
+	body.interior #pie {
+		position: relative;
+		background-color: #f8ca57;
+	}
+
+	body.interior #listado, body.interior #contenido {
+		padding-bottom: 200px;
+	}
+	body.interior #contenido img{
+
+		width: 80%;
+		background-color: white;
+		padding: 10px;
+		border:1px solid gray;
+		margin: 0 auto;
+		float: none;
+
+	}
+
+}
+
